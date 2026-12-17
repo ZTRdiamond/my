@@ -23,7 +23,7 @@
   },
   {
     "id": "mirasvara",
-    "title": "Mirasvara [Paused]",
+    "title": "Mirasvara [Deprecated]",
     "meta": "2026 · aplikasi web · musik",
     "description": "Layanan pengunduh trek Spotify ke format MP3 secara praktis. Cukup tempelkan tautan lagu untuk mendapatkan berkas audio berkualitas tinggi (128/320kbps) yang telah dilengkapi metadata lengkap seperti nama musisi, judul, dan sampul album. Dilengkapi pula dengan dokumentasi API untuk pengembang.",
     "image": "/images/mirasvara_banner.webp",
